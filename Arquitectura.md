@@ -1,5 +1,3 @@
-Este repositorio pretende ser un **API** que mimetiza algunas funciones básicas de Facebook.
-
 A grandes rasgos, la arquitectura es la siguiente:
 [[https://github.com/GustavoMeza/FacebookCloneApi/blob/master/arquitectura.png]]
 
