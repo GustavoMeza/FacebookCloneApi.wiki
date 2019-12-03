@@ -26,3 +26,6 @@ Se tiene además **Middleware** para gestionar:
 - **CORS policies**
 
 El protocolo de autenticación usado es [RFC7519](https://tools.ietf.org/html/rfc7519)
+
+El *diagrama Entidad-Relación* de los modelos es el siguiente:
+[[https://github.com/GustavoMeza/FacebookCloneApi/blob/master/diagrama-er.png]]
