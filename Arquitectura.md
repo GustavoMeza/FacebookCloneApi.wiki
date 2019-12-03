@@ -6,7 +6,7 @@ A grandes rasgos, la arquitectura es la siguiente:
 Es una variación del patrón **MVC**, donde:
 - `ApiController` maneja la lógica del controlador
 - `CollectionServices` manejan la lógica del modelo
-- Se hace omisión de la Vista por ser una Api.
+- Se hace omisión de la Vista por ser una **API**.
 
 La arquitectura además tiene un fuerte enfoque en el patrón **Dependency Injection**, donde:
 - `ServiceProvider` hace de Injector
@@ -15,7 +15,9 @@ La arquitectura además tiene un fuerte enfoque en el patrón **Dependency Injec
 
 Para optimizar recursos, las instancias servidas al cliente son únicas a manera de **Singleton**.
 
-Cabe señalar que esta esta implementación es la recomendada por el equipo de __ASP.NET__ al elaborar un `dotnet webapi`
+Además la relación `CollectionService` -> `CollectionManager` -> `MongoDB Driver` asemeja al de una arquitectura por capas
+
+Cabe señalar que esta esta implementación es la recomendada por el equipo de *ASP.NET* al elaborar un `dotnet webapi`
 
 Se tiene además **Middleware** para gestionar:
 - **Routing**
